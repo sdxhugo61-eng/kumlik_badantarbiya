@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haftalik Bodybuilding - Shaxsiy Matn</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Poppins', sans-serif; }
+    .hero-gradient { background: linear-gradient(135deg, #1e3a5f 0%, #0d9488 100%); }
+    .card-hover { transition: all 0.3s ease; }
+    .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+    .pulse-btn { animation: pulse 2s infinite; }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(20, 184, 166, 0.4); }
+      50% { box-shadow: 0 0 0 10px rgba(20, 184, 166, 0); }
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+  <nav class="fixed w-full z-50 bg-gray-900/90 backdrop-blur-sm border-b border-gray-800">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold text-teal-400">💪 FitZone</div>
+      <div class="hidden md:flex space-x-8">
+        <a href="#home" class="hover:text-teal-400 transition">Bosh sahifa</a>
+        <a href="#programs" class="hover:text-teal-400 transition">Dasturlar</a>
+        <a href="#exercises" class="hover:text-teal-400 transition">Mashqlar</a>
+        <a href="#nutrition" class="hover:text-teal-400 transition">Ovqatlanish</a>
+        <a href="#contact" class="hover:text-teal-400 transition">Bog'lanish</a>
+      </div>
+      <button class="md:hidden text-2xl">☰</button>
+    </div>
+  </nav>
+
+  <section id="home" class="hero-gradient min-h-screen flex items-center pt-16">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6">
+        Kuchingizni <span class="text-teal-400">Sinab Ko'ring</span>
+      </h1>
+      <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
+        Professional bodybuilding va fitness dasturlar. 
+        Haftalik shaxsiy matn orqali mashq qiling va natijaga erishing.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#programs" class="bg-teal-500 hover:bg-teal-600 px-8 py-4 rounded-full font-semibold transition pulse-btn">
+          boshlash
+        </a>
+        <a href="#exercises" class="border-2 border-teal-500 hover:bg-teal-500 px-8 py-4 rounded-full font-semibold transition">
+          Ko'proq bilish
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" class="py-20 bg-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+        <span class="text-teal-400">Haftalik</span> Dasturlar
+      </h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-900 p-8 rounded-2xl card-hover border border-gray-700">
+          <div class="text-5xl mb-4">🦷</div>
+          <h3 class="text-2xl font-bold mb-4">Boshlang'ich</h3>
+          <p class="text-gray-400 mb-6">Yangi boshlayotganlar uchun asosiy mashqlar va to'g'ri texnika.</p>
+          <ul class="space-y-2 mb-6 text-gray-300">
+            <li>✓ 3 kunlik mashq</li>
+            <li>✓ Asosiy texnikalar</li>
+            <li>✓ Ovqatlanish rejasi</li>
+          </ul>
+          <button class="w-full bg-teal-500 hover:bg-teal-600 py-3 rounded-full font-semibold transition">
+            Tanlash
+          </button>
+        </div>
+        <div class="bg-gradient-to-br from-teal-600 to-teal-800 p-8 rounded-2xl card-hover border border-teal-500">
+          <div class="text-5xl mb-4">🔥</div>
+          <h3 class="text-2xl font-bold mb-4">O'rta Daraja</h3>
+          <p class="text-gray-300 mb-6">Tajribali sportchilar uchun intensiv mashqlar va kuchaytirilgan dastur.</p>
+          <ul class="space-y-2 mb-6 text-gray-200">
+            <li>✓ 5 kunlik mashq</li>
+            <li>✓ Progressiv overload</li>
+            <li>✓ Shaxsiy diet plan</li>
+          </ul>
+          <button class="w-full bg-white text-teal-600 hover:bg-gray-100 py-3 rounded-full font-semibold transition">
+            Tanlash
+          </button>
+        </div>
+        <div class="bg-gray-900 p-8 rounded-2xl card-hover border border-gray-700">
+          <div class="text-5xl mb-4">⚡</div>
+          <h3 class="text-2xl font-bold mb-4">Professional</h3>
+          <p class="text-gray-400 mb-6">Professional darajadagi musobaqachilar uchun maxsus dastur.</p>
+          <ul class="space-y-2 mb-6 text-gray-300">
+            <li>✓ 6 kunlik mashq</li>
+            <li>✓ Split routine</li>
+            <li>✓ To'liq kontrola</li>
+          </ul>
+          <button class="w-full bg-teal-500 hover:bg-teal-600 py-3 rounded-full font-semibold transition">
+            Tanlash
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="exercises" class="py-20 bg-gray-900">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+        Asosiy <span class="text-teal-400">Mashqlar</span>
+      </h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-gray-800 p-6 rounded-xl card-hover">
+          <div class="h-40 bg-gradient-to-br from-teal-500 to-blue-600 rounded-lg mb-4 flex items-center justify-center text-4xl">🏋️</div>
+          <h3 class="text-xl font-bold mb-2">Bench Press</h3>
+          <p class="text-gray-400 text-sm">Kursak va yelkannni rivojlantirish uchun.</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-xl card-hover">
+          <div class="h-40 bg-gradient-to-br from-orange-500 to-red-600 rounded-lg mb-4 flex items-center justify-center text-4xl">🏋️</div>
+          <h3 class="text-xl font-bold mb-2">Squat</h3>
+          <p class="text-gray-400 text-sm">Son va orqa oyoq mushaklari uchun.</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-xl card-hover">
+          <div class="h-40 bg-gradient-to-br from-purple-500 to-pink-600 rounded-lg mb-4 flex items-center justify-center text-4xl">🏋️</div>
+          <h3 class="text-xl font-bold mb-2">Deadlift</h3>
+          <p class="text-gray-400 text-sm">Umumiy kuch va orqa qism uchun.</p>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-xl card-hover">
+          <div class="h-40 bg-gradient-to-br from-green-500 to-teal-600 rounded-lg mb-4 flex items-center justify-center text-4xl">🏋️</div>
+          <h3 class="text-xl font-bold mb-2">Military Press</h3>
+          <p class="text-gray-400 text-sm">Elka va trieps uchun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="nutrition" class="py-20 bg-gray-800">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+        Ovqatlanish <span class="text-teal-400">Rejasi</span>
+      </h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h3 class="text-2xl font-bold mb-6">Kunlik Kaloriya Hisoblash</h3>
+          <div class="space-y-6">
+            <div>
+              <label class="block mb-2">Vazn (kg)</label>
+              <input type="number" id="weight" placeholder="masalan: 70" class="w-full bg-gray-900 border border-gray-600 px-4 py-3 rounded-lg focus:border-teal-500 focus:outline-none">
+            </div>
+            <div>
+              <label class="block mb-2">Bo'y (sm)</label>
+              <input type="number" id="height" placeholder="masalan: 175" class="w-full bg-gray-900 border border-gray-600 px-4 py-3 rounded-lg focus:border-teal-500 focus:outline-none">
+            </div>
+            <div>
+              <label class="block mb-2">Yosh</label>
+              <input type="number" id="age" placeholder="masalan: 25" class="w-full bg-gray-900 border border-gray-600 px-4 py-3 rounded-lg focus:border-teal-500 focus:outline-none">
+            </div>
+            <button onclick="calculateCalories()" class="w-full bg-teal-500 hover:bg-teal-600 py-4 rounded-lg font-semibold transition">
+              Hisoblash
+            </button>
+            <div id="result" class="hidden bg-gray-900 p-6 rounded-lg border border-teal-500">
+              <p class="text-xl">Kunlik kaloriya: <span class="text-teal-400 font-bold text-2xl" id="calories">0</span> kcal</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-6">Ovqatlanish Jadvali</h3>
+          <div class="space-y-4">
+            <div class="bg-gray-900 p-4 rounded-lg flex items-center gap-4">
+              <span class="text-teal-400 text-2xl">🌅</span>
+              <div>
+                <p class="font-bold">Non Breakfast - 8:00</p>
+                <p class="text-gray-400 text-sm">Tuxum, non, meva</p>
+              </div>
+            </div>
+            <div class="bg-gray-900 p-4 rounded-lg flex items-center gap-4">
+              <span class="text-teal-400 text-2xl">☀️</span>
+              <div>
+                <p class="font-bold">Tushlik - 12:30</p>
+                <p class="text-gray-400 text-sm">Go'sht, guruch, sabzavot</p>
+              </div>
+            </div>
+            <div class="bg-gray-900 p-4 rounded-lg flex items-center gap-4">
+              <span class="text-teal-400 text-2xl">🌇</span>
+              <div>
+                <p class="font-bold">Kechki ovqat - 19:00</p>
+                <p class="text-gray-400 text-sm">Baliq, brokkoli</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 bg-gray-900">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-8">
+        <span class="text-teal-400">Bog'lanish</span>
+      </h2>
+      <p class="text-gray-400 mb-8">Savollaringiz bormi? Biz bilan bog'laning!</p>
+      <form class="space-y-4" onsubmit="submitForm(event)">
+        <input type="text" placeholder="Ismingiz" class="w-full bg-gray-800 border border-gray-600 px-4 py-4 rounded-lg focus:border-teal-500 focus:outline-none">
+        <input type="email" placeholder="Email" class="w-full bg-gray-800 border border-gray-600 px-4 py-4 rounded-lg focus:border-teal-500 focus:outline-none">
+        <textarea placeholder="Xabar" rows="5" class="w-full bg-gray-800 border border-gray-600 px-4 py-4 rounded-lg focus:border-teal-500 focus:outline-none"></textarea>
+        <button type="submit" class="w-full bg-teal-500 hover:bg-teal-600 py-4 rounded-lg font-semibold transition">
+          Yuborish
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="py-8 bg-gray-800 text-center border-t border-gray-700">
+    <p class="text-gray-400">© 2026 FitZone. Barcha huquqlar himoyalangan. 💪</p>
+  </footer>
+
+  <script>
+    function calculateCalories() {
+      const weight = parseFloat(document.getElementById('weight').value);
+      const height = parseFloat(document.getElementById('height').value);
+      const age = parseFloat(document.getElementById('age').value);
+      
+      if (weight && height && age) {
+        const calories = Math.round(22 * weight * 1.6);
+        document.getElementById('calories').textContent = calories;
+        document.getElementById('result').classList.remove('hidden');
+      }
+    }
+    
+    function submitForm(e) {
+      e.preventDefault();
+      alert('Rahmat! Xabaringiz yuborildi. Tez orada bog\'lanamiz!');
+    }
+  </script>
+
+</body>
+</html>
